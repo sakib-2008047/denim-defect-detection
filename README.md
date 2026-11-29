@@ -12,6 +12,7 @@ training/            YOLOv8n training pipeline (Google Colab)
 inference/           Real-time detection scripts (windowed / fullscreen / Pi-linked)
 raspberry_pi/        Raspberry Pi-side control script
 latency_benchmark/   Scripts behind the estimated latency budget (Table 2) - READ ITS README FIRST
+6_round2/`           Round-2 revision: held-out test split, statistics, host timing, oil-stain ageing test, industrial test (see 7_round2/README.md) | Sections 3.6, 4.1–4.4, 4.6, 4.10; Table 5; Fig. 11 |
 ```
 
 ## Important notes
@@ -59,3 +60,4 @@ If you use this code, please cite the associated dataset and manuscript
 
 Add a LICENSE file (e.g. MIT or CC-BY-4.0) before publishing - Zenodo
 reads this automatically when archiving via GitHub.
+
